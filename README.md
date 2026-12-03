@@ -5,6 +5,8 @@ makes studying them feel like a game.
 
 **Live:** https://www.studyquest.co
 
+**Demo Video:** https://youtu.be/-0GF7FM7OKk
+
 ## What it does
 
 1. **Sign up** with your email. Each account has its own decks, XP and streak.
