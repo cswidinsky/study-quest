@@ -747,6 +747,7 @@ def _request_quiz(*, api_key, model, instructions, lecture_text, question_count,
                         ),
                     }
                 },
+                **({"reasoning": {"effort": "none"}} if model == "gpt-6-luna" else {}),
                 max_output_tokens=question_count * 600 + 500,
                 store=False,
             )
